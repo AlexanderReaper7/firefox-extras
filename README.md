@@ -32,7 +32,7 @@ The pinned version is fully auditable and can be updated or replaced — see
 
 ### Toolbar Clock
 
-A `clock.uc.js` user script (`chrome/JS/clock.uc.js`) is included that displays
+A `clock.sys.mjs` background module (`chrome/JS/clock.sys.mjs`) is included that displays
 the current date and time in the Firefox toolbar as a proper toolbar widget. you can find it under the "customize toolbar..." menu by right clicking the toolbar. 
 It is deployed automatically by the deploy scripts alongside the loader.
 
@@ -121,7 +121,7 @@ Option B: Manual Installation
 
 - `chrome/userChrome.css` — imports the compiled `findbar.css` at runtime; also
   contains toolbar clock styles.
-- `chrome/JS/clock.uc.js` — toolbar clock user script (requires the JS loader).
+- `chrome/JS/clock.sys.mjs` — toolbar clock user script (requires the JS loader).
 - `src/refined-findbar.scss` — the mixin and styles
 - `src/findbar.scss` — entry file configuring options
 - `vendor/fx-autoconfig/` — vendored MrOtherGuy/fx-autoconfig JS loader (pinned
